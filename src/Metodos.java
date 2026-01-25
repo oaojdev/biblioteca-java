@@ -52,4 +52,22 @@ public class Metodos {
         }
 
     }
+
+    public static void excluirLivro(String[] nomeDoLivro,String[] nomeDoAutor, Scanner scan){
+
+        if (contador == 0){
+            System.out.println("Nenhum livro cadastrado!");
+        } else {
+            System.out.println("Digite o nome do livro que deseja excluir: ");
+            String livroQueDesejaExcluir = scan.nextLine();
+
+            for(int i = 0; i < contador; ++i){
+                if (nomeDoLivro[i].equalsIgnoreCase(livroQueDesejaExcluir)) {
+                    nomeDoLivro[contador] = livroQueDesejaExcluir;
+                    --contador;
+                    System.out.println("Livro excluido: " + nomeDoLivro[i] + "\nAutor do Livro:" + nomeDoAutor[i]);
+                }
+            }
+        }
+    }
 }
