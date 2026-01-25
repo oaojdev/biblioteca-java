@@ -19,11 +19,11 @@ public class Tela {
                 case 2:
                     Metodos.pesquisarLivroNome(livros, autores, scan);
                 case 3:
-                    System.out.println("Oi");
-                default:
+                    Metodos.excluirLivro(livros, autores, scan);
                     break;
                 case 4:
                     Metodos.listarLivros(livros, autores);
+                    break;
             }
         } while(opcao != 5);
 
