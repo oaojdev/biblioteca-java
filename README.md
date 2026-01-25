@@ -35,5 +35,5 @@
 
 ## Validação de Dados:
 
-<p>Verificar se todos os campos obrigatórios foram preenchidos antes de realizar o cadastro.</p>
+<p>Verificar se todos os campos obrigatórios foram preenchidos antes de realizar a função</p>
 <P>caso não tenha todos campos obrigatórios, enviar feedback do que falta e solicitar novamente</P>
