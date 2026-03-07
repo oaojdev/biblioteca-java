@@ -1,39 +1,75 @@
-# Sistema de Gerenciamento de Biblioteca em JAVA <img align="center" alt="JAVA" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-plain.svg">
+# 📚 Sistema de Gerenciamento de Biblioteca
 
-## Descrição do Projeto
+[![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)](https://www.oracle.com/java/)
+[![Status](https://img.shields.io/badge/Status-Concluído-success?style=flat)](https://github.com/joaobrittodev)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat&logo=opensourceinitiative&logoColor=white)](https://opensource.org/licenses/MIT)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joaobrittodev/)
 
-<P>Este sistema permitirá ao usuário gerenciar uma lista de livros em uma biblioteca usando arrays. O sistema deve permitir adicionar livros, pesquisar por título, excluir livros e listar todos os livros cadastrados</P>
+Uma aplicação robusta desenvolvida em **Java** que permite gerenciar o acervo de uma biblioteca de forma eficiente através do terminal, utilizando estruturas de arrays para manipulação de dados.
 
-## Menu do Sistema
-### O sistema deve apresentar um menu com 4 opções:
+---
 
-- Adicionar Novo Livro
-- Pesquisar Livro por Título
-- Excluir Livro pelo Título
-- Listar Todos os Livros
-- Sair do Sistema
+## 📖 Sobre o Projeto
 
-### Detalhes das Operações:
+Este sistema foi criado para consolidar conhecimentos em lógica de programação, manipulação de arrays e interação com o usuário via console. Ele simula o fluxo real de uma biblioteca, desde o cadastro até a manutenção do acervo.
 
-- Adicionar Novo Livro:
-  - Solicite ao usuário o título e o autor do livro.
-  - Armazene as informações em arrays.
-  - Exiba uma mensagem confirmando a adição do livro.
-- Pesquisar Livro por Título:
-  - Permita que o usuário busque um livro pelo título.
-  - Se o livro for encontrado, exiba suas informações. Caso contrário, informe "Livro não encontrado."
-- Excluir Livro pelo Título:
-  - Permita que o usuário exclua um livro pelo título.
-  - Se o livro for encontrado e excluído, exiba "Livro excluído com sucesso!". Se não for encontrado, informe "Livro não encontrado."
-- Listar Todos os Livros:
-  - Mostre todos os livros cadastrados no sistema.
-  - Se não houver livros cadastrados, exiba "Nenhum livro cadastrado."
+### 🛠️ Funcionalidades principais:
+* ✨ **Cadastro:** Adicionar novos livros com título e autor.
+* 🔍 **Pesquisa:** Localização rápida de exemplares por título.
+* 🗑️ **Exclusão:** Remoção de registros do sistema com feedback imediato.
+* 📋 **Listagem:** Exibição completa de todos os livros cadastrados.
 
-## Feedback nas Operações:
+---
 
-<p>Em todas as operações, fornecer feedback ao usuário.Se uma operação não puder ser concluída (por exemplo, ao tentar excluir um título inexistente), informar ao usuário com a mensagem "Operação falhou: título não encontrado."</p>
+## 🎮 Menu do Sistema
 
-## Validação de Dados:
+Ao iniciar a aplicação, o utilizador tem acesso a um menu interativo:
 
-<p>Verificar se todos os campos obrigatórios foram preenchidos antes de realizar a função</p>
-<P>caso não tenha todos campos obrigatórios, enviar feedback do que falta e solicitar novamente</P>
+1.  **Adicionar Novo Livro** (Solicita Título e Autor)
+2.  **Pesquisar Livro por Título**
+3.  **Excluir Livro pelo Título**
+4.  **Listar Todos os Livros**
+5.  **Sair do Sistema**
+
+---
+
+## 🛠️ Detalhes Técnicos
+
+* **Linguagem:** Java (JDK 11+)
+* **Armazenamento:** Utilização de Arrays para persistência em memória durante a execução.
+* **Validação:** Verificação de campos obrigatórios e tratamento de erros para títulos inexistentes.
+* **Feedback:** Mensagens de confirmação para cada operação realizada com sucesso ou falha.
+
+---
+
+## 💻 Como Executar
+
+1.  **Clone o repositório:**
+    ```bash
+    git clone [https://github.com/joaobrittodev/nome-do-repositorio.git](https://github.com/joaobrittodev/nome-do-repositorio.git)
+    ```
+2.  **Compile o projeto:**
+    ```bash
+    javac Main.java
+    ```
+3.  **Inicie o sistema:**
+    ```bash
+    java Main
+    ```
+
+---
+
+## 🚀 Próximos Passos (Roadmap)
+
+- [ ] Implementar persistência em arquivo `.txt` ou `.csv`.
+- [ ] Adicionar suporte a múltiplos autores por livro.
+- [ ] Criar uma interface gráfica (Swing ou JavaFX).
+- [ ] Implementar sistema de empréstimos com data de devolução.
+
+---
+
+## 👤 Autor
+
+Desenvolvido por **João Britto**. Vamo se conectar?
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joaobrittodev/)
